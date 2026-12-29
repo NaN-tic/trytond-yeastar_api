@@ -42,6 +42,15 @@ class CallTranscriptionLLMProcess(ModelSQL, ModelView):
     prompt = fields.Char('Prompt')
     response = fields.Text('Response', readonly=True)
 
+    def get_rec_name(self, name):
+        if self.activity:
+            return self.activity.rec_name
+        return super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('activity.rec_name', *clause[1:])]
+
 
 STATE = {'invisible': ~Bool(Eval('call_id'))}
 
