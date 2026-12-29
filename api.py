@@ -69,6 +69,19 @@ class YeastarEndpoint(ModelSQL, ModelView):
                 'Yeastar PBX.'),
             ]
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.action:
+            field = type(self).action
+            parts.append(field.translated().__get__(self, type(self)))
+        if self.yeastar:
+            parts.append(self.yeastar.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('yeastar.rec_name', *clause[1:])]
+
 
 class YeastarPBX(ModelSQL, ModelView):
     'Yeastar PBX'

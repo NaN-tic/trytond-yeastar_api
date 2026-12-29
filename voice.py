@@ -97,6 +97,16 @@ class VoicePromptText(ModelSQL, ModelView):
         default.setdefault('text', None)
         return super().copy(prompts_text, default=default)
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.language_code:
+            field = type(self).language_code
+            parts.append(field.translated().__get__(self, type(self)))
+        if self.voice:
+            field = type(self).voice
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
 
 class VoicePrompt(ModelSQL, ModelView):
     'Voice Prompt'
