@@ -1316,3 +1316,91 @@ msgstr "Crea una activitat"
 msgctxt "wizard_button:yeastar.create.from_progress_call,start,end:"
 msgid "Cancel"
 msgstr "Cancel·lar"
+
+msgctxt "model:activity.configuration.yeastar,string:"
+msgid "Activity Configuration Yeastar"
+msgstr "Configuració de l'activitat de Yeastar"
+
+msgctxt "model:call.transcription,string:"
+msgid "Call Transcription"
+msgstr "Transcripció de trucades"
+
+msgctxt "model:call.transcription.llm.process,string:"
+msgid "Call Transcription Llm Process"
+msgstr "Procés LLM de transcripció de trucades"
+
+msgctxt "model:ir.rule.group,name:rule_group_transcription_job_companies"
+msgid "User in companies"
+msgstr "Usuari de les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_webhook_call_companies"
+msgid "User in companies"
+msgstr "Usuari de les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_webhook_event_companies"
+msgid "User in companies"
+msgstr "Usuari de les empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_webhook_leg_companies"
+msgid "User in companies"
+msgstr "Usuari de les empreses"
+
+msgctxt "model:ir.ui.menu,name:menu_transcription_jobs"
+msgid "Call Recordings"
+msgstr "Enregistraments de trucades"
+
+msgctxt "model:voice.prompt,string:"
+msgid "Voice Prompt"
+msgstr "Avís de veu"
+
+msgctxt "model:voice.prompt.text,string:"
+msgid "Voice Prompt Text"
+msgstr "Text d'avís de veu"
+
+msgctxt "model:voice.prompt.translate_text.start,string:"
+msgid "Voice Prompt Translate Text Start"
+msgstr "Inici de la traducció del text de l'avís de veu"
+
+msgctxt "model:yeastar.cdr,string:"
+msgid "Yeastar Cdr"
+msgstr "CDR de Yeastar"
+
+msgctxt "model:yeastar.contact,string:"
+msgid "Yeastar Contact"
+msgstr "Contacte de Yeastar"
+
+msgctxt "model:yeastar.create.from_progress_call.start,string:"
+msgid "Yeastar Create From Progress Call Start"
+msgstr "Inici de la creació a partir d'una trucada en curs"
+
+msgctxt "model:yeastar.endpoint,string:"
+msgid "Yeastar Endpoint"
+msgstr "Punt d'accés de Yeastar"
+
+msgctxt "model:yeastar.pbx,string:"
+msgid "Yeastar Pbx"
+msgstr "Centraleta de Yeastar"
+
+msgctxt "model:yeastar.phonebook,string:"
+msgid "Yeastar Phonebook"
+msgstr "Guia telefònica de Yeastar"
+
+msgctxt "model:yeastar.phonebook-yeastar.contact,string:"
+msgid "Yeastar Phonebook - Yeastar Contact"
+msgstr "Contacte de la guia telefònica de Yeastar"
+
+msgctxt "model:yeastar.transcription.job,string:"
+msgid "Yeastar Transcription Job"
+msgstr "Transcripció d'enregistrament de Yeastar"
+
+msgctxt "model:yeastar.webhook.call,string:"
+msgid "Yeastar Webhook Call"
+msgstr "Trucada processada de Yeastar"
+
+msgctxt "model:yeastar.webhook.event,string:"
+msgid "Yeastar Webhook Event"
+msgstr "Esdeveniment del webhook de Yeastar"
+
+msgctxt "model:yeastar.webhook.leg,string:"
+msgid "Yeastar Webhook Leg"
+msgstr "Tram de trucada externa de Yeastar"
